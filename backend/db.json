@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "email": "reynandargallon4@gmail.com",
+      "password": "$2b$10$YQNEWIQ9KgCAeyYFwOvdS.DODOEJkJOlTnYxDlEtSYBaKTAkWiwQq",
+      "id": "hjj-7_zsJwk"
+    },
+    {
+      "email": "rey",
+      "password": "$2b$10$crNZfYUhQ5g5hDgVdfc5bezlOVgQJE/UORV.TS91WyvDKwSfCDZaK",
+      "id": "cHEvH4okTx4"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "eat",
+      "completed": true,
+      "userId": "hjj-7_zsJwk",
+      "dueDate": "2026-05-16",
+      "id": "ntMB7JA2n7A"
+    },
+    {
+      "title": "sleep",
+      "completed": false,
+      "userId": "hjj-7_zsJwk",
+      "dueDate": "2026-05-10",
+      "id": "P54IFruR-Nc"
+    },
+    {
+      "title": "cooking",
+      "completed": true,
+      "userId": "cHEvH4okTx4",
+      "dueDate": "2026-05-30",
+      "id": "9G6mbOCiZQY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

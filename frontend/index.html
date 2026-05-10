@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App - Task Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <!-- HEADER -->
+  <div class="header">
+    <h1>📋 Todo System</h1>
+    <p>Organize your tasks efficiently</p>
+  </div>
+
+  <button id="logoutBtn" class="logout-btn hidden" onclick="logout()">Logout</button>
+
+  <!-- AUTH SECTION -->
+  <div id="authSection" class="auth-section">
+    <h2 id="formTitle">Login</h2>
+
+    <!-- LOGIN FORM -->
+    <div id="authForm">
+      <div class="form-group">
+        <input type="email" id="email" placeholder="Enter your email or Name">
+      </div>
+      <div class="form-group">
+        <input type="password" id="password" placeholder="Enter your password">
+      </div>
+      <div class="button-group">
+        <button class="btn-primary" onclick="login()">Login</button>
+      </div>
+    </div>
+
+    <!-- REGISTER FORM -->
+    <div id="registerForm" style="display: none;">
+      <div class="form-group">
+        <input type="email" id="regEmail" placeholder="Enter your email or Name">
+      </div>
+      <div class="form-group">
+        <input type="password" id="regPassword" placeholder="Create a password">
+      </div>
+      <div class="form-group">
+        <input type="password" id="regConfirmPassword" placeholder="Confirm password">
+      </div>
+      <div class="button-group">
+        <button class="btn-primary" onclick="register()">Register</button>
+      </div>
+    </div>
+
+    <!-- TOGGLE BETWEEN LOGIN AND REGISTER -->
+    <div class="toggle-auth" id="toggleText">
+      Don't have an account? <button onclick="switchToRegister()">Register</button>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT (AFTER LOGIN) -->
+  <div id="mainContent" class="main-content hidden">
+    
+    <!-- ADD TASK SECTION -->
+    <div class="section">
+      <h3 class="section-title">Add New Task</h3>
+      <div class="input-group">
+        <input type="text" id="taskInput" placeholder="What do you want to accomplish?">
+        <input type="date" id="dueDateInput" title="Optional due date">
+        <button class="btn-primary" onclick="addTask()">Add Task</button>
+      </div>
+    </div>
+
+    <!-- SEARCH AND FILTER -->
+    <div class="section controls-section">
+      <div class="controls-row">
+        <input type="search" id="searchInput" class="search-input" placeholder="Search tasks..." oninput="searchTasks(this.value)">
+        <div class="filter-group">
+          <button class="filter-btn active" onclick="setFilter('all')">All</button>
+          <button class="filter-btn" onclick="setFilter('completed')">Completed</button>
+          <button class="filter-btn" onclick="setFilter('incomplete')">Incomplete</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TASK LIST SECTION -->
+    <div class="section">
+      <h3 class="section-title">Your Tasks</h3>
+      <ul id="taskList"></ul>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
